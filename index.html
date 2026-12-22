@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mihai Popescu — BTC Pulse, free Bitcoin on-chain datasets</title>
+  <meta name="description" content="The GitHub Pages root for MihaiPopescu1985. BTC Pulse publishes Bitcoin's daily on-chain history as plain JSON at stable URLs, parsed from a full node's own block files.">
+  <link rel="canonical" href="https://mihaipopescu1985.github.io/">
+  <style>
+    /* Self-contained on purpose: this page is served from a different
+       repository to the site it points at, so it shares no stylesheet, no
+       font file and no script with it. The colours are BTC Pulse's own, so
+       that a reader who trims the URL and lands here can tell the two are
+       related. Nothing is fetched from anywhere: no font CDN, no analytics,
+       no cookie. */
+    :root {
+      color-scheme: light dark;
+      --bg:    light-dark(#f6f7f9, #101418);
+      --panel: light-dark(#ffffff, #171c22);
+      --line:  light-dark(#e3e6ea, #262d35);
+      --ink:   light-dark(#101418, #eef1f4);
+      --muted: light-dark(#58616c, #9aa4ae);
+      --accent: light-dark(#2d4a63, #9cc3e6);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+      background: var(--bg);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { max-width: 42rem; margin: 0 auto; }
+    h1 { font-size: 1.75rem; letter-spacing: -0.01em; margin: 0 0 0.25rem; }
+    h2 { font-size: 1.1rem; margin: 2.25rem 0 0.5rem; }
+    .who { color: var(--muted); margin: 0 0 2rem; }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 1.25rem 1.25rem 0.5rem;
+    }
+    a { color: var(--accent); }
+    ul { padding-left: 1.1rem; }
+    li { margin: 0.35rem 0; }
+    /* A URL written out as text is one long word, and on a narrow screen it
+       runs out of the panel rather than wrapping. */
+    code { font-size: 0.9em; overflow-wrap: anywhere; }
+    footer {
+      margin-top: 3rem; padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted); font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Mihai Popescu</h1>
+    <p class="who">Published from GitHub at <code>mihaipopescu1985.github.io</code>.</p>
+
+    <div class="panel">
+      <h2 style="margin-top:0"><a href="https://mihaipopescu1985.github.io/BTC_pulse/">BTC Pulse</a></h2>
+      <p>
+        Bitcoin's daily history, parsed from a full node's own block files and
+        published as plain JSON at stable URLs. No account, no key, no rate
+        limit. Every file can be pinned to a commit, so a figure quoted today
+        can be checked years from now. Beside the data are articles that answer
+        one question each, offline, and commit the figures they computed.
+      </p>
+      <p>
+        What each file holds, what its columns mean and in what units, how it is
+        checked against a running node, and what it may be used for are all
+        stated in one place, beside the data and written with it. That page is
+        the right first stop, and it is the only place those things are said:
+        the price series is not the project's to give away, and a second
+        description of the terms would be free to drift from the first.
+      </p>
+      <ul>
+        <li><a href="https://mihaipopescu1985.github.io/BTC_pulse/viewer/catalog.html">The data catalogue</a> — start here</li>
+        <li><a href="https://mihaipopescu1985.github.io/BTC_pulse/llms.txt"><code>llms.txt</code></a> — the same, for a reader that runs nothing</li>
+        <li><a href="https://mihaipopescu1985.github.io/BTC_pulse/viewer/">The dashboard</a> — the data drawn, computed in your browser</li>
+        <li><a href="https://mihaipopescu1985.github.io/BTC_pulse/viewer/articles.html">The articles</a></li>
+        <li><a href="https://github.com/MihaiPopescu1985/BTC_pulse"><code>github.com/MihaiPopescu1985/BTC_pulse</code></a> — everything above, including how it is produced</li>
+      </ul>
+    </div>
+
+    <h2>Earlier work</h2>
+    <p>
+      <code>bitcoin-charts</code> was the first version of this and is retired.
+      Its pages are still served and each one redirects to whatever replaced it,
+      because an address somebody published is an address that should keep
+      answering.
+    </p>
+
+    <footer>
+      The licences are stated with the data, in the catalogue, and not here:
+      this page is served from another repository and no test of the project's
+      can hold a word of it, so it points at what is tested rather than saying
+      the same thing again in slightly different words.
+    </footer>
+  </main>
+</body>
+</html>

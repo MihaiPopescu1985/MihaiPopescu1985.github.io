@@ -1,0 +1,18 @@
+# Everything here is meant to be read, by people and by machines alike.
+#
+# This file grants nothing that its absence did not already grant: with no
+# robots.txt at all, every crawler is allowed everything, AI crawlers included.
+# What it adds is the sitemap below, and a plain statement of intent for anyone
+# who comes looking for one.
+#
+# It governs this whole host, so it also covers /bitcoin-charts/, the retired
+# site whose pages redirect into BTC_pulse. Those redirects are currently the
+# oldest indexed route into the project and must stay crawlable.
+#
+# A reader that would rather not parse HTML should start here:
+#   https://mihaipopescu1985.github.io/BTC_pulse/llms.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mihaipopescu1985.github.io/BTC_pulse/sitemap.xml
